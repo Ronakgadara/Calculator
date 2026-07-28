@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#ECEFF1"
+    android:padding="20dp"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            android:background="@drawable/display_bg"
+            android:gravity="bottom|end"
+            android:padding="16dp"
+            android:layout_marginBottom="20dp"
+            android:elevation="6dp">
+
+            <EditText
+                android:id="@+id/etInput"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@android:color/transparent"
+                android:gravity="end"
+                android:hint="0"
+                android:inputType="none"
+                android:textColor="#212121"
+                android:textSize="36sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="4"
+            android:alignmentMode="alignMargins"
+            android:rowOrderPreserved="false"
+            android:useDefaultMargins="true"
+            android:layout_marginTop="8dp">
+
+            <android.widget.Button android:id="@+id/btnClear" android:text="AC" style="@style/FuncButton"
+                android:layout_columnWeight="1" android:layout_rowWeight="1" />
+            <android.widget.Button android:id="@+id/btnBack" android:text="⌫" style="@style/FuncButton"
+                android:layout_columnWeight="1" android:layout_rowWeight="1" />
+            <android.widget.Button android:id="@+id/btnPer" android:text="%" style="@style/OpButton"
+                android:layout_columnWeight="1" android:layout_rowWeight="1" />
+            <android.widget.Button android:id="@+id/btnDivide" android:text="÷" style="@style/OpButton"
+                android:layout_columnWeight="1" android:layout_rowWeight="1" />
+
+            <android.widget.Button android:id="@+id/btn7" android:text="7" style="@style/CalcButton" />
+            <android.widget.Button android:id="@+id/btn8" android:text="8" style="@style/CalcButton" />
+            <android.widget.Button android:id="@+id/btn9" android:text="9" style="@style/CalcButton" />
+            <android.widget.Button android:id="@+id/btnMultiply" android:text="×" style="@style/OpButton" />
+
+            <android.widget.Button android:id="@+id/btn4" android:text="4" style="@style/CalcButton" />
+            <android.widget.Button android:id="@+id/btn5" android:text="5" style="@style/CalcButton" />
+            <android.widget.Button android:id="@+id/btn6" android:text="6" style="@style/CalcButton" />
+            <android.widget.Button android:id="@+id/btnSubtract" android:text="−" style="@style/OpButton" />
+
+            <android.widget.Button android:id="@+id/btn1" android:text="1" style="@style/CalcButton" />
+            <android.widget.Button android:id="@+id/btn2" android:text="2" style="@style/CalcButton" />
+            <android.widget.Button android:id="@+id/btn3" android:text="3" style="@style/CalcButton" />
+            <android.widget.Button android:id="@+id/btnAdd" android:text="+" style="@style/OpButton" />
+
+            <android.widget.Button android:id="@+id/btn00" android:text="00" style="@style/CalcButton" />
+            <android.widget.Button android:id="@+id/btn0" android:text="0" style="@style/CalcButton" />
+            <android.widget.Button android:id="@+id/btnDot" android:text="." style="@style/CalcButton" />
+            <android.widget.Button android:id="@+id/btnEqual" android:text="=" style="@style/EqualButton" />
+
+        </GridLayout>
+
+    </LinearLayout>
+</ScrollView>
